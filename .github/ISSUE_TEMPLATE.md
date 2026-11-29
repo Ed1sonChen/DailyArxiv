@@ -1,5 +1,5 @@
 ---
-title: Latest 15 Papers - November 26, 2026
+title: Latest 15 Papers - November 29, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/Ed1sonChen/DailyArxiv) page for a better reading experience and more papers.**
