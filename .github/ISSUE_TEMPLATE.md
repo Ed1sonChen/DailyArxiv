@@ -1,5 +1,5 @@
 ---
-title: Latest 15 Papers - December 30, 2026
+title: Latest 15 Papers - December 31, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/Ed1sonChen/DailyArxiv) page for a better reading experience and more papers.**
@@ -7,6 +7,7 @@ labels: documentation
 ## agentic robot
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code](https://arxiv.org/abs/2612.48731v1)** | 2026-12-30 | <details><summary>25 pa...</summary><p>25 pages, 9 figures, 13 tables</p></details> |
 | **[STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model](https://arxiv.org/abs/2612.40330v1)** | 2026-12-24 |  |
 | **[Agentic Robotic Ultrasound with an LLM Coding Agent](https://arxiv.org/abs/2612.37225v1)** | 2026-12-22 | <details><summary>19 pa...</summary><p>19 pages, 16 figures, 12 tables</p></details> |
 | **[EnJade: Simulating Coupled Multi-Joint and Deformable Contact Dynamics](https://arxiv.org/abs/2612.36140v1)** | 2026-12-22 |  |
@@ -21,11 +22,18 @@ labels: documentation
 | **[Structured World-State Reasoning for Agentic Robotic Search](https://arxiv.org/abs/2609.23841v2)** | 2026-12-17 | <details><summary>9 pag...</summary><p>9 pages, 5 figures, Submitted to the IEEE International Conference on Robotics and Automation (ICRA) 2027</p></details> |
 | **[Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents](https://arxiv.org/abs/2612.27860v1)** | 2026-12-17 |  |
 | **[Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](https://arxiv.org/abs/2612.18627v2)** | 2026-12-16 |  |
-| **[SEEK: Self-Evolution through Execution Knowledge for Robot-Use Agents](https://arxiv.org/abs/2611.33915v2)** | 2026-12-16 | <details><summary>17 pa...</summary><p>17 pages. Project page: https://zeyangguan.github.io/SEEK-Agentic-Robot-Manipulation/</p></details> |
 
 ## Robot Use Agent
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Who Decides the Next Move? Phase-Aware Decision Allocation for Efficient Robot-Use Agents](https://arxiv.org/abs/2612.48877v1)** | 2026-12-30 |  |
+| **[RoboDB: Retrieval-Augmented Robot In-Context Learning from Internet Demonstrations](https://arxiv.org/abs/2612.48582v1)** | 2026-12-30 |  |
+| **[Scaling Unattended Evolution of Robot-Use Agents in the Real World](https://arxiv.org/abs/2612.27471v3)** | 2026-12-30 | <details><summary>Proje...</summary><p>Project page at https://hydrofoooil.github.io/COHERE/</p></details> |
+| **[Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation](https://arxiv.org/abs/2612.39037v2)** | 2026-12-30 |  |
+| **[RoboMurphy: Benchmarking Closed-Loop Recovery of Robot-Use Agents under Chained Physical Traps](https://arxiv.org/abs/2612.47970v1)** | 2026-12-30 |  |
+| **[Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies](https://arxiv.org/abs/2612.47935v1)** | 2026-12-30 | <details><summary>14 pa...</summary><p>14 pages, 5 figures, 3 tables</p></details> |
+| **[CellRUA: A shared runtime for industrial robot-use agents](https://arxiv.org/abs/2612.47752v1)** | 2026-12-30 | <details><summary>11 pa...</summary><p>11 pages, 5 figures, 6 tables, including appendices</p></details> |
+| **[Second Nature: Consolidating Experience and Reasoning into the Habits of a Robot-Use Agent](https://arxiv.org/abs/2612.47702v1)** | 2026-12-30 |  |
 | **[DuoRUA: Full-Duplex Human-Robot Interaction While Acting](https://arxiv.org/abs/2612.46803v1)** | 2026-12-29 | <details><summary>12 pa...</summary><p>12 pages, 8 figures, 7 tables</p></details> |
 | **[Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation](https://arxiv.org/abs/2612.46308v1)** | 2026-12-29 | <details><summary>19 pa...</summary><p>19 pages. Project page: https://robota-ai.github.io/robota-pd/</p></details> |
 | **[Instant-RUA: Less Reasoning through Skill and Program Reuse](https://arxiv.org/abs/2612.46283v1)** | 2026-12-29 | <details><summary>Proje...</summary><p>Project page: https://chenkangjie1123.github.io/Instant-RUA/, Code at: https://github.com/chenkangjie1123/Instant-RUA</p></details> |
@@ -33,50 +41,42 @@ labels: documentation
 | **[PreAct: Augmenting Robot-Use Agents with a Counterfactual Physical Reasoning Tool](https://arxiv.org/abs/2612.34891v2)** | 2026-12-29 |  |
 | **[SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents](https://arxiv.org/abs/2612.45878v1)** | 2026-12-29 |  |
 | **[LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1](https://arxiv.org/abs/2612.40549v2)** | 2026-12-29 | 9 pages, 4 figures |
-| **[PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents](https://arxiv.org/abs/2612.45377v1)** | 2026-12-28 |  |
-| **[$η_0$-RL Towards General Embodied Intelligence](https://arxiv.org/abs/2612.45317v1)** | 2026-12-28 | $η_0$-RL tech report |
-| **[OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents](https://arxiv.org/abs/2612.45239v1)** | 2026-12-28 | <details><summary>17 pa...</summary><p>17 pages (8 pages main text + references and appendix), 4 main figures. Project page: https://boss-server-ops.github.io/OmniRUA-Page/ | Code: https://github.com/boss-server-ops/OmniRUA | Models: https://huggingface.co/heart666888/OmniRUA-9B and https://huggingface.co/heart666888/OmniRUA-27B</p></details> |
-| **[ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents](https://arxiv.org/abs/2612.45193v1)** | 2026-12-28 | <details><summary>19 pa...</summary><p>19 pages, 21 figures. Project page: https://fastrua.ai/ora Code: https://github.com/fast-rua/ORA</p></details> |
-| **[RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](https://arxiv.org/abs/2612.41437v2)** | 2026-12-28 | <details><summary>46 pa...</summary><p>46 pages, 15 figures, 17 tables. Project page: https://rua-r1.github.io ; Code: https://github.com/RLinf/RLinf/tree/reproduce/rua-r1 ; Model: https://huggingface.co/RLinf/RUA-R1</p></details> |
-| **[WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model](https://arxiv.org/abs/2612.38306v2)** | 2026-12-28 | <details><summary>Proje...</summary><p>Project page: https://wuro-ai.github.io/WorldRUA/</p></details> |
-| **[GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents](https://arxiv.org/abs/2612.44628v1)** | 2026-12-28 | <details><summary>9 pag...</summary><p>9 pages, 3 figures, 4 tables</p></details> |
-| **[SAGE-PhyRUA: Physical Self-Improvement for Precision Manipulation and Force Control](https://arxiv.org/abs/2612.43622v1)** | 2026-12-27 | <details><summary>15 pa...</summary><p>15 pages, 9 figures, 2 tables</p></details> |
 
 ## Vision Language Action
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[When and How to Apply Visual Instructions for Vision-Language-Action Models](https://arxiv.org/abs/2612.46896v1)** | 2026-12-29 | <details><summary>21 pa...</summary><p>21 pages, 19 figures, 2 tables</p></details> |
-| **[Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations](https://arxiv.org/abs/2612.46774v1)** | 2026-12-29 | <details><summary>23 pa...</summary><p>23 pages, 8 figures, 12 tables</p></details> |
-| **[RegICL: In-Context Robot Learning with Region-Level Retrieval](https://arxiv.org/abs/2612.46574v1)** | 2026-12-29 | 16 pages, 6 figures |
-| **[Revisiting Embodied Chain-of-Thought for Generalizable Robot Manipulation](https://arxiv.org/abs/2606.03784v4)** | 2026-12-29 |  |
-| **[ContextVLA: Vision-Language-Action Model with Amortized Multi-Frame Context](https://arxiv.org/abs/2510.04246v3)** | 2026-12-29 | <details><summary>Proje...</summary><p>Project page: https://huiwon-jang.github.io/contextvla</p></details> |
-| **[DuoFrame: Steering Vision-Language-Action Models Towards Robust Spatial Grounding](https://arxiv.org/abs/2612.46521v1)** | 2026-12-29 |  |
-| **[Breaking the Vision-Action Shortcut: Latent Interface Training for Generalizable Robotics Foundation Models](https://arxiv.org/abs/2609.12641v2)** | 2026-12-29 | <details><summary>Proje...</summary><p>Project page: https://magiclab-nus.github.io/LIT/?v=37955c5 Re-run recorded baseline from original paper to get more accurate baseline performance</p></details> |
-| **[When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models](https://arxiv.org/abs/2612.46477v1)** | 2026-12-29 |  |
-| **[Dual-Source Latent Memory Weaving for Vision-Language-Action Models](https://arxiv.org/abs/2607.07608v3)** | 2026-12-29 |  |
-| **[One-shot Human Video-Guided Adaptation for Vision-Language-Action Models](https://arxiv.org/abs/2610.19746v4)** | 2026-12-29 |  |
-| **[Deixis: Following Counterfactual Robot Instructions through Two Points](https://arxiv.org/abs/2612.46275v1)** | 2026-12-29 | <details><summary>24 pa...</summary><p>24 pages. Project page: https://jinzijie-bupt.github.io/Deixis/</p></details> |
-| **[AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving](https://arxiv.org/abs/2612.46243v1)** | 2026-12-29 |  |
-| **[BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications](https://arxiv.org/abs/2612.46224v1)** | 2026-12-29 |  |
-| **[Discrete Diffusion VLA: Bringing Discrete Diffusion to Action Decoding in Vision-Language-Action Policies](https://arxiv.org/abs/2508.20072v6)** | 2026-12-29 | 17 pages |
-| **[Towards 360$^\circ$ Embodied UAV Tracking Without Turning](https://arxiv.org/abs/2611.33934v3)** | 2026-12-29 |  |
+| **[Lngram: N-gram Conditional Memory in Latent Space](https://arxiv.org/abs/2605.24869v3)** | 2026-12-30 |  |
+| **[SPINE: A 3D-Stacked, Private Near-Memory Architecture for On-Robot Multi-Rate VLA Inference](https://arxiv.org/abs/2612.48608v1)** | 2026-12-30 |  |
+| **[S$^2$Ctrl: Speculative Steering for Non-Blocking VLA Control](https://arxiv.org/abs/2612.45130v2)** | 2026-12-30 | <details><summary>20 pa...</summary><p>20 pages, 8 figures. Project page: https://chujie-wang.github.io/S2Ctrl/</p></details> |
+| **[When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models](https://arxiv.org/abs/2612.48454v1)** | 2026-12-30 |  |
+| **[Interject: Measuring the Value of Interrupting a Robot Policy](https://arxiv.org/abs/2612.48327v1)** | 2026-12-30 | <details><summary>82 pa...</summary><p>82 pages, 27 figures, 78 tables. Ziying Song, Zejian Kang and Lei Yang contributed equally. Chen Lv is the corresponding author. Project page at https://modaxiansheng.github.io/Interject-Project/</p></details> |
+| **[CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment](https://arxiv.org/abs/2612.48262v1)** | 2026-12-30 |  |
+| **[Adversarially Robust Failure Monitoring for Vision--Language--Action Policies](https://arxiv.org/abs/2612.48217v1)** | 2026-12-30 |  |
+| **[ReFineVLA: Multimodal Reasoning-Aware Generalist Robotic Policies via Teacher-Guided Fine-Tuning](https://arxiv.org/abs/2604.17800v2)** | 2026-12-30 | <details><summary>arXiv...</summary><p>arXiv admin note: substantial text overlap with arXiv:2505.19080</p></details> |
+| **[PACE: Phase-Progress-Aware Credit for Long-Horizon Embodied Manipulation](https://arxiv.org/abs/2608.15026v2)** | 2026-12-30 | 9 pages, 6 figures |
+| **[Characterizing and Predicting Stage Contention in Heterogeneous Vision-Language-Action Serving](https://arxiv.org/abs/2612.47940v1)** | 2026-12-30 |  |
+| **[RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks](https://arxiv.org/abs/2612.47917v1)** | 2026-12-30 |  |
+| **[BasisMerge: Continual Merging of Vision-Language-Action Policies with Protected Singular Subspaces](https://arxiv.org/abs/2612.47872v1)** | 2026-12-30 | <details><summary>16 pa...</summary><p>16 pages, 4 figures, 11 tables. Project page: https://basismerge.github.io/</p></details> |
+| **[Triggering Generalist Reasoning via Predictive Uncertainty for Dual-System VLA](https://arxiv.org/abs/2610.05025v3)** | 2026-12-30 | <details><summary>Accep...</summary><p>Accepted by NeurIPS 2026</p></details> |
+| **[Why does $π_0$ forget to speak? Model stitching locates different captioning failures in $π_0$ and $π_{0.5}$](https://arxiv.org/abs/2612.47722v1)** | 2026-12-30 | <details><summary>Accep...</summary><p>Accepted at The Fourth Workshop on Unifying Representations in Neural Models (UniReps 2026)</p></details> |
+| **[Robustness Margins for Local Visual Perturbations in Vision-Language-Action Policies with Flow Matching](https://arxiv.org/abs/2612.47505v1)** | 2026-12-30 | <details><summary>Accep...</summary><p>Accepted at ICLR 2027. 28 pages, 12 figures, 10 tables</p></details> |
 
 ## world model
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[WorldBind: Surfel-Anchored Memory for Persistent World Generation](https://arxiv.org/abs/2612.47186v1)** | 2026-12-29 | <details><summary>Proje...</summary><p>Project page: https://jarrentwu1031.github.io/WorldBind; Code: https://github.com/TencentARC/WorldBind</p></details> |
-| **[PixelWorld: Physically Consistent Video Generation with Pixel Programming](https://arxiv.org/abs/2612.47147v1)** | 2026-12-29 | <details><summary>33 pa...</summary><p>33 pages. Project page: https://spherelab.ai/PixelWorld ; Code: https://github.com/Sphere-AI-Lab/PixelWorld</p></details> |
-| **[ATLAS: Per-Terminal Agentic Uplink Scheduling for LEO Direct-to-Satellite IoT](https://arxiv.org/abs/2612.47128v1)** | 2026-12-29 | <details><summary>5 pag...</summary><p>5 pages, 5 figures. Interactive simulator and code: https://atlassat.github.io</p></details> |
-| **[PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State](https://arxiv.org/abs/2612.47118v1)** | 2026-12-29 | <details><summary>Proje...</summary><p>Project Page: https://haowensun-me.github.io/panoexchange</p></details> |
-| **[MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes](https://arxiv.org/abs/2612.45358v2)** | 2026-12-29 | <details><summary>Proje...</summary><p>Project website: https://mimicduo.github.io</p></details> |
-| **[MixWorld: Sim-and-Real Co-Training for Robotic World Models](https://arxiv.org/abs/2612.47093v1)** | 2026-12-29 |  |
-| **[Discovering Efficient Formulas from Code World Models](https://arxiv.org/abs/2612.47064v1)** | 2026-12-29 | <details><summary>10 pa...</summary><p>10 pages, 7 figures, 7 tables</p></details> |
-| **[CompWorld: Compositional Action Control for Video World Models](https://arxiv.org/abs/2612.46951v1)** | 2026-12-29 | <details><summary>Accep...</summary><p>Accepted at ICLR 2027</p></details> |
-| **[Neural Network Programming Across Architectures and Modalities](https://arxiv.org/abs/2612.46933v1)** | 2026-12-29 | <details><summary>22 pa...</summary><p>22 pages, 8 figures, 20 tables. Experimental code, trained weights, and reproduction tools available at https://github.com/3800656636/neural-network-programming. NFunc programming system available at https://github.com/3800656636/NFunc</p></details> |
-| **[Bidirectional Latent World Models](https://arxiv.org/abs/2612.34388v2)** | 2026-12-29 | <details><summary>16 pa...</summary><p>16 pages, 5 figures, 5 tables. Code: https://github.com/Thiggel/ReWorldModel</p></details> |
-| **[When Actions Matter: Causal Affordances for Long-Horizon Credit Assignment in World Models](https://arxiv.org/abs/2612.46760v1)** | 2026-12-29 | <details><summary>Accep...</summary><p>Accepted at NeurIPS 2026. 56 pages, 11 figures. Project page: https://wham-rl.github.io/</p></details> |
-| **[ERP-JEPA: A Latent World Model for Planning in Enterprise Software](https://arxiv.org/abs/2612.38630v2)** | 2026-12-29 | <details><summary>34 pa...</summary><p>34 pages, 3 figures, 9 tables. Code: https://github.com/RuntimeAgentlabs/ERP-JEPA Data: https://huggingface.co/datasets/Runtimelabs/ERP-56k</p></details> |
-| **[Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling](https://arxiv.org/abs/2612.46670v1)** | 2026-12-29 | <details><summary>Paper...</summary><p>Paper accepted to AAAI 2027</p></details> |
-| **[VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds](https://arxiv.org/abs/2612.46643v1)** | 2026-12-29 | <details><summary>23 pa...</summary><p>23 pages, 11 figures. Project page: https://zylinh.github.io/VividWorld/</p></details> |
-| **[Orbia: Do Generated Videos Form a Consistent 3D World?](https://arxiv.org/abs/2610.20693v3)** | 2026-12-29 | <details><summary>Techn...</summary><p>Technical Report; 75 pages, 44 figures, 20 tables; Project page at https://orbia-bench.github.io/ Code at https://github.com/worldbench/Orbia Dataset at https://huggingface.co/datasets/Orbia/Orbia</p></details> |
+| **[QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning](https://arxiv.org/abs/2612.49114v1)** | 2026-12-30 | <details><summary>Proje...</summary><p>Project page: https://thomasbi.me/qmimic</p></details> |
+| **[Temporal Straightening for Latent Planning](https://arxiv.org/abs/2603.12231v4)** | 2026-12-30 | ICML2026; Updated |
+| **[Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation](https://arxiv.org/abs/2612.48815v1)** | 2026-12-30 | <details><summary>27 pa...</summary><p>27 pages, including appendix. Project page: https://dual-sim-project.github.io/</p></details> |
+| **[Towards Consistent Joint Visual-Trajectory Prediction for Surgical World Modeling](https://arxiv.org/abs/2612.48805v1)** | 2026-12-30 | <details><summary>14 pa...</summary><p>14 pages including supplementary material, 3 figures, 6 tables. Weiliang Huang and Huanrong Liu share first authorship. Bob Zhang, Guy Rosman, and Qingbiao Li are co-corresponding authors</p></details> |
+| **[LoopSync: Kinematics-Aligned Retrieval and Zero-Leakage KV Attention for Persistent Video World Models](https://arxiv.org/abs/2612.35269v2)** | 2026-12-30 | <details><summary>38 pa...</summary><p>38 pages (8 pages main text, 25 pages appendix), 9 figures. Code and evaluation logs: https://github.com/scmmm/Looooooopsync</p></details> |
+| **[COMB:A Factorized Object-Centric World Model, and What Its Structure Buys a Policy](https://arxiv.org/abs/2612.48739v1)** | 2026-12-30 |  |
+| **[Rethinking World Models for Safety-Critical Embodied Systems](https://arxiv.org/abs/2609.03774v3)** | 2026-12-30 | <details><summary>6 pag...</summary><p>6 pages, 2 figures. Perspective article</p></details> |
+| **[Toward Faithful Surgical World Models: Co-Evolving State and Video via Bidirectional Coupling](https://arxiv.org/abs/2612.48626v1)** | 2026-12-30 |  |
+| **[Beyond Raw Simulation FPS: Durable Multi-Solver Physics-State Production on Multi-GPU Nodes](https://arxiv.org/abs/2612.48625v1)** | 2026-12-30 | <details><summary>27 pa...</summary><p>27 pages, 10 figures, 16 tables. Code and benchmark results at https://github.com/hesd10/HetOpt</p></details> |
+| **[Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed](https://arxiv.org/abs/2612.48619v1)** | 2026-12-30 | <details><summary>28 pa...</summary><p>28 pages, 5 figures, 16 tables. Submitted to ICWM 2027</p></details> |
+| **[SurgHorizon: Long-Horizon Surgical World Modeling with Plausible Instrument-Tissue Dynamics](https://arxiv.org/abs/2606.19889v2)** | 2026-12-30 | <details><summary>https...</summary><p>https://github.com/CUHK-AIM-Group/SurgHorizon</p></details> |
+| **[S$^2$-JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models](https://arxiv.org/abs/2612.48468v1)** | 2026-12-30 |  |
+| **[Successor Targets for Representation Alignment in Decoder-Free World Models](https://arxiv.org/abs/2612.48464v1)** | 2026-12-30 |  |
+| **[Look Back, Look Ahead: Learning When to Prepare and Respond in Streaming Video](https://arxiv.org/abs/2612.48414v1)** | 2026-12-30 |  |
+| **[Emergent Effective Physics Inside Frozen Neural World Models](https://arxiv.org/abs/2612.25794v3)** | 2026-12-30 | <details><summary>40 pa...</summary><p>40 pages, 11 figures (6 in the main text and 5 in the appendix). Teng Cao and Yu Deng contributed equally</p></details> |
 
